@@ -29,8 +29,14 @@ Open http://localhost:4173. No build step or dependencies are required.
 
 Prices and phone numbers are intentionally omitted. The hostel’s exact address and public contact details are not supplied. The enquiry planner does not send requests or confirm bookings. It prepares a message the visitor can copy, and states this clearly. Connect an approved contact channel before offering live enquiries.
 
-Interior and lifestyle photographs are illustrative Unsplash images, not verified photographs of Nestora. Replace them with actual property photography when available. Google Fonts supplies Manrope and DM Sans. No analytics, cookies, server-side data collection, or payment integrations are added.
+Interior and lifestyle photographs are illustrative Unsplash and Pexels images, not verified photographs of Nestora. Replace them with actual property photography when available. Google Fonts supplies Manrope and DM Sans. No analytics, cookies, server-side data collection, or payment integrations are added.
 
 ## Validation
 
 JavaScript syntax check; desktop and mobile browser review; room tabs; keyboard navigation; gallery dialog; enquiry preparation; mobile navigation; image loading; no horizontal overflow at 390px.
+
+## Visual refresh
+
+The palette uses teal, mint, coral, sunflower yellow, lilac, and peach. A consistent inline SVG icon set replaces decorative text symbols. Buttons, gallery photos, amenity cards, room tabs, and FAQ rows have hover feedback and shadows. One-shot scroll entrances, room transitions, a floating house badge, and coastal wave animations respect reduced-motion preferences.
+
+Room imagery shows ordinary shared accommodation and student living, not luxury hotel suites. Illustrative sources include Marcus Loke’s hostel room (Unsplash), sakana’s student study space (Unsplash), and Ahmet ÇÖTÜR’s simple twin room (Pexels photo 28054887). These are not photos of Nestora.
