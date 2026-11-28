@@ -6,7 +6,7 @@ A responsive hostel website for students and working professionals in Calicut, K
 
 Custom domain: https://hostels.zedqhub.com
 
-GitHub Pages source: `main` branch, repository root. The `CNAME` file declares the custom domain. DNS should contain a DNS-only CNAME for `hostels` pointing to `anoopvalsan.github.io`. Enable HTTPS in GitHub Pages once its certificate is available.
+GitHub Pages source: `main` branch, repository root. The `CNAME` file declares the custom domain. Cloudflare is configured with a DNS-only CNAME for `hostels` pointing to `anoopvalsan.github.io`. The custom domain is verified, its certificate is active, and HTTPS enforcement is enabled.
 
 ## Run locally
 
